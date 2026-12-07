@@ -2,7 +2,18 @@
 
 English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot Wars S), PlayStation, 1996.
 
-**Status: work in progress, v0.30.** The story script, menus, names and battle text are translated; character profiles and graphics are next.
+**Status: work in progress, v0.90.** Everything is translated, including profiles, graphics and movies; full playthrough checks of both routes come before v1.0.
+
+## Done in v0.90
+- Every character profile, robot entry and ending epilogue, laid out for its window
+- Mission objectives including the turn countdowns
+- Full protagonist names (up to 10 + 8 letters) and full spirit names
+- Name entry with proper letter pages for each font
+- Title logo and title menu, chapter title cards, battle popups and marks
+- Opening movie staff cards and logo, the prologue story crawl, ending movie text and the copyright card
+- Karaoke lyrics for every song, fitted to the karaoke screen
+- Launch shouts, transformation cut-ins, game over and quit messages, and story scenes the earlier tools had missed
+- Many menu and window fixes found by testing in both fonts
 
 ## Done in v0.30
 - Every battle quote (about 1,170 lines) and the defeat lines
@@ -22,9 +33,16 @@ English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot
 - Tested in game through the opening on DuckStation
 
 ## Still to do
-- Character profiles
-- Title logo in the original gold and blue 3D style, chapter cards and other graphics
-- Movies last
+- Full playthrough checks of both routes, every branch and both endings, then v1.0
+
+## Screenshots (v0.90)
+![](screenshots/v0.90/01_title.png)
+![](screenshots/v0.90/02_copyright_card.png)
+![](screenshots/v0.90/03_chapter_card.png)
+![](screenshots/v0.90/04_getter_cutin.png)
+![](screenshots/v0.90/05_karaoke.png)
+![](screenshots/v0.90/06_name_entry.png)
+![](screenshots/v0.90/07_profile.png)
 
 ## Screenshots (v0.30 battle)
 ![](screenshots/v0.30/battle_mixed.png)
