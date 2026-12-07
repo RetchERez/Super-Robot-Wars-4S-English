@@ -2,7 +2,14 @@
 
 English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot Wars S), PlayStation, 1996.
 
-**Status: work in progress, v0.90.** Everything is translated, including profiles, graphics and movies; full playthrough checks of both routes come before v1.0.
+**Status: v1.0.** The complete game is in English: story, battle, menus, profiles, graphics and movies, in two editions (CAPS and Mixed Case).
+
+## Done in v1.0
+- Combine, Getter change and battle shout captions shown over movies
+- Farewell, data erased and game over lines laid out as single pages
+- Robot mode names, pressure lines and many window fixes found by testing
+- Every dialogue page rendered in game and checked in both fonts
+- Every story choice and route split tested in game in both fonts
 
 ## Done in v0.90
 - Every character profile, robot entry and ending epilogue, laid out for its window
@@ -32,8 +39,15 @@ English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot
 - Text engine adjusted so lines start flush left instead of the Japanese indent
 - Tested in game through the opening on DuckStation
 
-## Still to do
-- Full playthrough checks of both routes, every branch and both endings, then v1.0
+## Known issues
+- The load screen slot list shows names cut to 6 letters each
+- Keep each save to one font version; the other version shows its lower case letters oddly
+- The map menu can run off the right edge when a unit stands at the far right, as in the original game
+- The ending credit names are still in Japanese
+
+## Screenshots (v1.0)
+![](screenshots/v1.0/01_combine_caption.png)
+![](screenshots/v1.0/02_getter_caption.png)
 
 ## Screenshots (v0.90)
 ![](screenshots/v0.90/01_title.png)
