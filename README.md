@@ -2,7 +2,12 @@
 
 English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot Wars S), PlayStation, 1996.
 
-**Status: work in progress, v0.10.** The story script is translated; menus, names, battle quotes, character profiles and graphics are next.
+**Status: work in progress, v0.20.** The story script, menus and names are translated; battle quotes, character profiles and graphics are next.
+
+## Done in v0.20
+- All menus and submenus, every unit, pilot, weapon, skill, spirit and terrain name, music and chapter titles
+- Narrow windows widened so English words fit, with matching cursor bars
+- Full review of the story script against the Japanese
 
 ## Done in v0.10
 - The whole story script translated: about 8,600 lines covering both routes and every protagonist personality
@@ -13,13 +18,16 @@ English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot
 - Tested in game through the opening on DuckStation
 
 ## Still to do
-- Menus, unit and pilot names, weapons and status screens
 - Battle quotes and defeat lines
 - Character profiles
 - Title logo in the original gold and blue 3D style, chapter cards and other graphics
 - Movies last
 
-## Screenshots
+## Screenshots (v0.20 menus)
+![](screenshots/v0.20/v020_final_mixed.png)
+![](screenshots/v0.20/v020_final_caps.png)
+
+## Screenshots (v0.10 story)
 | Mixed Case | CAPS |
 |---|---|
 | ![](screenshots/01_mixed_opening.png) | ![](screenshots/05_caps_opening.png) |
