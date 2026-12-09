@@ -46,6 +46,18 @@ English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot
 - The ending credit names are still in Japanese
 
 ## Screenshots (v1.0)
+![](screenshots/v1.0final/srw4s_v1.0.gif)
+
+| Mixed Case | CAPS |
+|---|---|
+| ![](screenshots/v1.0final/01_mixed_title.png) | ![](screenshots/v1.0final/07_caps_story_mari.png) |
+| ![](screenshots/v1.0final/02_mixed_story_zambot_crew.png) | ![](screenshots/v1.0final/08_caps_story_radio_traffic.png) |
+| ![](screenshots/v1.0final/03_mixed_battle_zambot_combination.png) | ![](screenshots/v1.0final/09_caps_battle_quote.png) |
+| ![](screenshots/v1.0final/04_mixed_map_menu.png) | ![](screenshots/v1.0final/10_caps_weapons_list.png) |
+| ![](screenshots/v1.0final/05_mixed_interlude.png) | ![](screenshots/v1.0final/11_caps_deploy.png) |
+| ![](screenshots/v1.0final/06_mixed_story_choice.png) | ![](screenshots/v1.0final/12_caps_story_choice.png) |
+
+## Screenshots (v1.0 captions)
 ![](screenshots/v1.0/01_combine_caption.png)
 ![](screenshots/v1.0/02_getter_caption.png)
 
