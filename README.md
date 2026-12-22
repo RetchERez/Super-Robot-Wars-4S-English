@@ -2,15 +2,7 @@
 
 English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot Wars S), PlayStation, 1996.
 
-**Status: v1.1.** The complete game is in English: story, battle, menus, profiles, graphics and movies, in two editions (CAPS and Mixed Case).
-
-## Done in v1.1
-- The map menu and unit menu stay on screen when a unit stands at the far right; the Save and End Turn questions too
-- Safety checks in the dialogue code, so bad text data (as after loading a save state made on another image) stops safely instead of crashing with "unknown opcode" on ePSXe
-- CAPS and Mixed Case now share the same disc layout
-- The data track ends with the standard gap before the audio tracks, as on the original disc
-- The unit info window no longer runs off the bottom of the screen; the second pilot box no longer covers it or wraps at the right edge
-- Shorter "Plug in a mouse" and "Plug in a pad" messages that fit their box
+**Status: v1.0.** The complete game is in English: story, battle, menus, profiles, graphics and movies, in two editions (CAPS and Mixed Case).
 
 ## Done in v1.0
 - Combine, Getter change and battle shout captions shown over movies
@@ -50,7 +42,7 @@ English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot
 ## Known issues
 - The load screen slot list shows names cut to 6 letters each
 - Keep each save to one font version; the other version shows its lower case letters oddly
-- Emulator save states only work with the exact same patched image; after updating or switching CAPS/Mixed Case, load from the memory card
+- The map menu can run off the right edge when a unit stands at the far right, as in the original game
 - The ending credit names are still in Japanese
 
 ## Screenshots (v1.0)
