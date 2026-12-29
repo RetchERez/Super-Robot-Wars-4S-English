@@ -96,3 +96,7 @@ English translation patch for **Dai-4-ji Super Robot Taisen S** (4th Super Robot
 
 ## Patching
 Download the zip from Releases; readme.txt inside explains patching with xdelta3. You need your own disc: Dai-4-ji Super Robot Taisen S (Japan) (Rev 1), PlayStation the Best SLPS-91014 (Redump), 3-track BIN/CUE. Only Track 1 is patched.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
